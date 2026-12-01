@@ -1,4 +1,3 @@
-# Sistema_de_Controle_de_Estoque 
 # Sistema de Cadastro de Alunos
 
 Trabalho prático desenvolvido para a disciplina de Introdução à Ciência da Computação (INE5201) da Universidade Federal de Santa Catarina (UFSC). O projeto consiste na implementação de uma aplicação de gerenciamento acadêmico em Python, integrando persistência de dados em banco relacional SQLite, operações completas de CRUD (cadastro, consulta, edição e exclusão), exportação em CSV e uma interface gráfica interativa.
